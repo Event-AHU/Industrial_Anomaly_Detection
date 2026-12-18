@@ -1,0 +1,6 @@
+# Python 3.11
+torch==2.4.1
+mmengine==0.10.7
+mmcv>=2.0.0rc4,<2.2.0
+mmdet==3.3.0
+transformers==4.39.3
